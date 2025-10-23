@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tansan Digital - Marketplace Jasa Digital Terpercaya</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <div class="logo">
+                    <img src="tansan-logo.png" alt="Tansan Digital Logo" class="logo-img">
+                </div>
+                <h1>Tansan Digital</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#services">Layanan & Harga</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Marketplace Jasa Digital Terpercaya</h1>
+            <p>Solusi lengkap untuk kebutuhan digital Anda dengan bonus konsultasi 5 kali selama masa pengerjaan</p>
+            <div class="hero-buttons">
+                <a href="#services" class="cta-button">Jelajahi Layanan</a>
+                <a href="https://wa.me/6283119226089" class="cta-button-secondary" target="_blank">
+                    <i class="fab fa-whatsapp"></i> Konsultasi Sekarang
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services & Pricing Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Layanan & Paket Harga</h2>
+            <p class="services-subtitle">Semua paket sudah termasuk bonus konsultasi 5 kali selama masa pengerjaan</p>
+            <div class="services-grid">
+                <!-- EduTansan -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>EduTansan</h3>
+                    <p>Jasa pembuatan proposal/skripsi + aplikasi, serta pembuatan jurnal untuk publish di Sinta 3-6 dan
+                        non-Sinta</p>
+                    <ul class="service-features">
+                        <li>Proposal & Skripsi Berkualitas</li>
+                        <li>Pembuatan Aplikasi Pendukung</li>
+                        <li>Jurnal Sinta 3-6</li>
+                        <li>Jurnal Non-Sinta</li>
+                    </ul>
+                    <div class="pricing-section">
+                        <div class="price-item">
+                            <span class="price-label">Proposal/Skripsi + Aplikasi</span>
+                            <span class="price">Rp 2.500.000 - 5.000.000</span>
+                        </div>
+                        <div class="price-item">
+                            <span class="price-label">Jurnal Sinta 3-6</span>
+                            <span class="price">Rp 1.500.000 - 3.000.000</span>
+                        </div>
+                        <div class="price-item">
+                            <span class="price-label">Jurnal Non-Sinta</span>
+                            <span class="price">Rp 800.000 - 1.500.000</span>
+                        </div>
+                    </div>
+                    <div class="service-buttons">
+                        <button class="btn-order" onclick="orderService('EduTansan')">
+                            <i class="fas fa-shopping-cart"></i> Order Sekarang
+                        </button>
+                        <button class="btn-consult" onclick="consultPrice('EduTansan')">
+                            <i class="fas fa-comments"></i> Konsultasi Harga
+                        </button>
+                    </div>
+                </div>
+
+                <!-- AppsTansan -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>AppsTansan</h3>
+                    <p>Landing page UMKM terintegrasi WhatsApp dan website fungsional dengan fitur lengkap</p>
+                    <ul class="service-features">
+                        <li>Landing Page UMKM + WhatsApp</li>
+                        <li>Website Penjualan & Transaksi</li>
+                        <li>Fitur Komunikasi & Dukungan</li>
+                        <li>Sistem Pengelolaan</li>
+                    </ul>
+                    <div class="pricing-section">
+                        <div class="price-item">
+                            <span class="price-label">Landing Page UMKM + WA</span>
+                            <span class="price">Rp 800.000 - 1.500.000</span>
+                        </div>
+                        <div class="price-item">
+                            <span class="price-label">Website Fungsional</span>
+                            <span class="price">Rp 2.000.000 - 4.000.000</span>
+                        </div>
+                        <div class="price-item">
+                            <span class="price-label">Website Interaktif</span>
+                            <span class="price">Rp 3.000.000 - 6.000.000</span>
+                        </div>
+                    </div>
+                    <div class="service-buttons">
+                        <button class="btn-order" onclick="orderService('AppsTansan')">
+                            <i class="fas fa-shopping-cart"></i> Order Sekarang
+                        </button>
+                        <button class="btn-consult" onclick="consultPrice('AppsTansan')">
+                            <i class="fas fa-comments"></i> Konsultasi Harga
+                        </button>
+                    </div>
+                </div>
+
+                <!-- TansanEkspor -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>TansanEkspor</h3>
+                    <p>Pendampingan ekspor untuk UMKM yang ingin menembus pasar internasional</p>
+                    <ul class="service-features">
+                        <li>Konsultasi Ekspor</li>
+                        <li>Dokumentasi Ekspor</li>
+                        <li>Strategi Pemasaran Global</li>
+                        <li>Pendampingan Proses</li>
+                    </ul>
+                    <div class="pricing-section">
+                        <div class="price-item">
+                            <span class="price-label">Konsultasi Dasar</span>
+                            <span class="price">Rp 1.000.000 - 2.000.000</span>
+                        </div>
+                        <div class="price-item">
+                            <span class="price-label">Pendampingan Lengkap</span>
+                            <span class="price">Rp 3.000.000 - 5.000.000</span>
+                        </div>
+                    </div>
+                    <div class="service-buttons">
+                        <button class="btn-order" onclick="orderService('TansanEkspor')">
+                            <i class="fas fa-shopping-cart"></i> Order Sekarang
+                        </button>
+                        <button class="btn-consult" onclick="consultPrice('TansanEkspor')">
+                            <i class="fas fa-comments"></i> Konsultasi Harga
+                        </button>
+                    </div>
+                </div>
+
+                <!-- VPSTansan -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3>VPSTansan</h3>
+                    <p>Pendampingan pembuatan akun Ocean Digital dan setting aaPanel untuk hosting optimal</p>
+                    <ul class="service-features">
+                        <li>Setup Ocean Digital</li>
+                        <li>Konfigurasi aaPanel</li>
+                        <li>Optimasi Server</li>
+                        <li>Monitoring & Maintenance</li>
+                    </ul>
+                    <div class="pricing-section">
+                        <div class="price-item">
+                            <span class="price-label">Setup Ocean Digital</span>
+                            <span class="price">Rp 500.000 - 800.000</span>
+                        </div>
+                        <div class="price-item">
+                            <span class="price-label">Konfigurasi aaPanel</span>
+                            <span class="price">Rp 300.000 - 600.000</span>
+                        </div>
+                        <div class="price-item">
+                            <span class="price-label">Paket Lengkap</span>
+                            <span class="price">Rp 700.000 - 1.200.000</span>
+                        </div>
+                    </div>
+                    <div class="service-buttons">
+                        <button class="btn-order" onclick="orderService('VPSTansan')">
+                            <i class="fas fa-shopping-cart"></i> Order Sekarang
+                        </button>
+                        <button class="btn-consult" onclick="consultPrice('VPSTansan')">
+                            <i class="fas fa-comments"></i> Konsultasi Harga
+                        </button>
+                    </div>
+                </div>
+
+                <!-- DeployTansan -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>DeployTansan</h3>
+                    <p>Pendampingan pembuatan aplikasi dengan AI coding untuk solusi modern dan efisien</p>
+                    <ul class="service-features">
+                        <li>AI-Powered Development</li>
+                        <li>Rapid Prototyping</li>
+                        <li>Modern Tech Stack</li>
+                        <li>Deployment Automation</li>
+                    </ul>
+                    <div class="pricing-section">
+                        <div class="price-item">
+                            <span class="price-label">Aplikasi Sederhana</span>
+                            <span class="price">Rp 1.500.000 - 3.000.000</span>
+                        </div>
+                        <div class="price-item">
+                            <span class="price-label">Aplikasi Kompleks</span>
+                            <span class="price">Rp 3.500.000 - 7.000.000</span>
+                        </div>
+                    </div>
+                    <div class="service-buttons">
+                        <button class="btn-order" onclick="orderService('DeployTansan')">
+                            <i class="fas fa-shopping-cart"></i> Order Sekarang
+                        </button>
+                        <button class="btn-consult" onclick="consultPrice('DeployTansan')">
+                            <i class="fas fa-comments"></i> Konsultasi Harga
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="pricing-note">
+                <p><strong>Catatan:</strong> Harga belum termasuk domain dan hosting. Semua paket mendapat bonus
+                    konsultasi 5 kali selama masa pengerjaan.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2>Mengapa Memilih Tansan Digital?</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <i class="fas fa-comments"></i>
+                    <h3>Konsultasi 5 Kali</h3>
+                    <p>Bonus konsultasi gratis selama masa pengerjaan untuk memastikan hasil sesuai kebutuhan</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-clock"></i>
+                    <h3>Pengerjaan Tepat Waktu</h3>
+                    <p>Komitmen menyelesaikan proyek sesuai timeline yang telah disepakati</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Kualitas Terjamin</h3>
+                    <p>Hasil kerja berkualitas tinggi dengan standar profesional</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-headset"></i>
+                    <h3>Support 24/7</h3>
+                    <p>Tim support siap membantu Anda kapan saja</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Hubungi Kami</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Siap Memulai Proyek Anda?</h3>
+                    <p>Konsultasikan kebutuhan digital Anda dengan tim ahli kami. Dapatkan solusi terbaik untuk bisnis
+                        Anda.</p>
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>WhatsApp: +62 831-1922-6089</span>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <span>Email: infotansandigital@unisgu.ac.id</span>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Gorontalo, Indonesia</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <input type="text" placeholder="Nama Lengkap" required>
+                        <input type="email" placeholder="Email" required>
+                        <select required>
+                            <option value="">Pilih Layanan</option>
+                            <option value="edutansan">EduTansan</option>
+                            <option value="appstansan">AppsTansan</option>
+                            <option value="tansanekspor">TansanEkspor</option>
+                            <option value="vpstansan">VPSTansan</option>
+                            <option value="deploytansan">DeployTansan</option>
+                        </select>
+                        <textarea placeholder="Deskripsi Kebutuhan" rows="4" required></textarea>
+                        <button type="submit">Kirim Pesan</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Tansan Digital</h3>
+                    <p>Marketplace jasa digital terpercaya untuk solusi bisnis modern Anda.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Layanan</h4>
+                    <ul>
+                        <li><a href="#services">EduTansan</a></li>
+                        <li><a href="#services">AppsTansan</a></li>
+                        <li><a href="#services">TansanEkspor</a></li>
+                        <li><a href="#services">VPSTansan</a></li>
+                        <li><a href="#services">DeployTansan</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Kontak</h4>
+                    <ul>
+                        <li>WhatsApp: +62 831-1922-6089</li>
+                        <li>Email: infotansandigital@unisgu.ac.id</li>
+                        <li>Gorontalo, Indonesia</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Tansan Digital. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
